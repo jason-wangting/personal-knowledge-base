@@ -7,7 +7,7 @@ About five years ago, I started leading a team to develop Workflow Canvas, a low
 
 Today, I'm focusing on how to leverage AI to generate workflows automatically, rather than requiring engineers to manually create them by dragging and dropping components.
 
-So, I have experience in both building engineering platforms and developing AI coding agents. I think that's probably why I was invited to join this project.
+So, I have experience in both building engineering platforms and developing AI coding agents.
 
 I'm really happy to be part of the team and to explore this interesting topic together with you.
 
